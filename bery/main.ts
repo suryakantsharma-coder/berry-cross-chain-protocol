@@ -15,7 +15,7 @@ import {
     srcChainId
 } from "./constants";
 import type { BytesLike } from "ethers";
-import { bridge } from "./SushiXSwap/SushiXSwap";
+import { bridge } from "../SushiXSwap/SushiXSwap";
 import { arbitrum, base } from "viem/chains";
 
 const log = console.log;
